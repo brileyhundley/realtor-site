@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Briley Hundley | Gentry Real Estate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-content">
+      <span class="logo">
+        <span id="mynameinheader">Briley Hundley<span>REALTOR®</span></span>
+        <img id="navgentrylogo" src="assets/gentrylogo.png" alt="Gentry Real Estate Logo">
+      </span>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <div class="nav-links">
+        <!-- <a href="index.html" class="active">Home</a> -->
+        <a href="https://www.homes.com/real-estate-agents/briley-hundley/j4z7yx4/" target="_blank" rel="noopener noreferrer">Listings | Search For a Home</a>
+        <a href="https://www.showingnew.com/brileyhundley" target="_blank" rel="noopener noreferrer">New Builds</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Find Your Next Home in the Valley</h1>
+      <p>Dedicated, local expertise to help you buy or sell with confidence.</p>
+      <a href="https://www.homes.com/real-estate-agents/briley-hundley/j4z7yx4/" target="_blank" rel="noopener noreferrer" class="btn">View Current Listings</a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div id="aboutme">
+        <!-- <h2>About Me</h2> -->
+        <p id="hiimbriley">Hi! I'm Briley (like Riley with a B) Hundley.</p>
+        <p>I’ve lived in the East Valley my entire life, and I love calling this place home. Whether you're looking to sell your current house or find your next one, I’d love to help make the process smooth and stress free!</p>
+      </div>
+
+      <!-- <div class="card">
+        <h3>Services Offered</h3>
+        <ul>
+          <li>Buyer Representation</li>
+          <li>Home Valuation & Listing Strategy</li>
+          <li>Relocation Assistance</li>
+          <li>Investment Property Consultation</li>
+        </ul>
+      </div> -->
+
+      <div class="profile-wrapper">
+        <img src="assets/myheadshot.png" alt="Briley Hundley" class="circle-pic">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section bg-light">
+    <div class="container text-center">
+      <h2>Get in Touch</h2>
+      <p>Ready to start your search? Thinking about selling your home? Reach out anytime.</p>
+      <div class="contact-info">
+        <p><strong>Phone:</strong> <a href="tel:+14806467575">(480) 646-7575</a></p>
+        <p><strong>Email:</strong> <a href="mailto:hundleyrealtor@gmail.com">hundleyrealtor@gmail.com</a></p>
+        <p><strong>License:</strong> SA723243000</p>
+        <p><strong>Brokerage:</strong> <a href="https://gentryrealestategroup.com/" target="_blank" rel="noopener noreferrer">Gentry Real Estate</a></p>
+      </div>
+      <div id="containerforrealtorandeqhousing">
+        <img src="assets/realtorandeqhousingdarkblueish.png" />
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2027 Briley Hundley</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.innerHTML = isOpen ? "&times;" : "&#9776;";
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = "&#9776;";
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest("nav") && navLinks.classList.contains("open")) {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = "&#9776;";
+      }
+    });
+  </script>
+
+</body>
+</html>
