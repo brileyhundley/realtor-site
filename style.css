@@ -63,7 +63,7 @@ nav {
 .logo {
   display: flex;
   align-items: center;
-  font-size: 1.75rem;
+  font-size: 1.64rem;
   font-weight: 700;
   color: var(--color-white);
   text-decoration: none;
@@ -84,7 +84,7 @@ nav {
 }
 
 #navgentrylogo {
-  max-width: 250px;
+  max-width: 220px;
   height: auto;
 }
 
@@ -131,7 +131,7 @@ nav {
    ========================================= */
 .hero {
   background: linear-gradient(rgba(26, 54, 93, 0.2), rgba(26, 54, 93, 0.2)),
-              url("assets/iStock-1191349897.jpg") center / cover no-repeat;
+              url("assets/iStock-1191349897.webp") center / cover no-repeat;
   color: var(--color-white);
   padding: 120px 0;
   text-align: center;
@@ -385,14 +385,55 @@ footer {
 }
 
 @media (max-width: 414px) {
-  .logo {
+  /* .logo {
     margin-left: auto;
     margin-right: auto;
-  }
+  } */
 
   .menu-toggle {
-    width: 100%;
+    /* width: 100%;
     margin-left: auto;
-    margin-right: auto;
+    margin-right: auto; */
+    position: absolute;
+    right: 8px;
+    border: 1px solid transparent;
   }
+
+  .menu-toggle[aria-expanded="true"] {
+    top: 17px;
+  }
+
+  .menu-toggle:hover {
+    border-color: transparent;
+    color: var(--color-accent);
+  }
+
+  @media (max-width: 375px) {
+    #mynameinheader {
+        font-size: 1rem;
+        padding-right: 8px;
+        margin-right: 8px;
+    }
+
+    #navgentrylogo {
+        max-width: 145px;
+    }
+  }
+
+  @media (max-width: 349px) {
+    #mynameinheader {
+        font-size: .9rem;
+        padding-right: 6px;
+        margin-right: 6px;
+    }
+
+    #navgentrylogo {
+        max-width: 125px;
+    }
+
+    .menu-toggle[aria-expanded="true"] {
+        top: 13px;
+    }
+  }
+
 }
